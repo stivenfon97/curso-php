@@ -1,0 +1,20 @@
+{
+    "name": "stiven/test",
+    "description": "Pruebas para composer",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Stiven\\Test\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "skip"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "nesbot/carbon": "^3.0@dev",
+        "phpoffice/phpspreadsheet": "dev-master"
+    }
+}

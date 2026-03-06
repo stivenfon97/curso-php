@@ -1,0 +1,4 @@
+error: Error message - 2025-07-15 17:09:33
+log: el usuario ha hecho lo siguiente - 2025-07-15 17:09:33
+error: Error message - 2025-07-15 17:10:16
+log: el usuario ha hecho lo siguiente - 2025-07-15 17:10:16
